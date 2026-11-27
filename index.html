@@ -3,6 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Gara: Sahumerios 100% naturales, Porta Sahumerios en cerámica esmaltada y accesorios artesanales para armonizar tus espacios.">
     <title>Gara - Sahumerios Artesanales</title>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -21,6 +22,8 @@
                 <li><a href="#contacto">Contacto</a></li>
             </ul>
         </nav>
+        <button type="button" id="BotonCarrito" class="BotonCarrito" aria-label="Abrir carrito de compras">🛒 Carrito (<span id="CantidadCarrito">0</span>)
+        </button>
     </header>
 
     <main>
@@ -119,8 +122,31 @@
     </main>
 
     <footer>
+         <div id="CarritoModal" class="CarritoModal hidden" role="dialog" aria-modal="true" aria-labelledby="CarritoTitulo">
+        <div class="ContenidoCarrito">
+        <div class="CarritoHeader">
+            <h3 id="CarritoTitulo">Tu Carrito</h3>
+            <button type="button" id="CerrarCarrito" class="BotonCerrar" aria-label="Cerrar carrito">X</button>
+        </div>
+
+        <ul id="ListaCarrito" class="ListaCarrito"></ul>
+
+        <div class="ResumenCarrito">
+            <p>Total: <strong>$<span id="TotalCarrito">0</span></strong></p>
+            <p id="MensajeCarrito" class="MensajeCarrito" aria-live="polite"></p>
+        </div>
+
+        <div class="AccionCarrito">
+            <button type="button" id="BotonLimpiarCarrito" class="LimpiarCarrito">Vaciar Carrito</button>
+            <button type="button" id="BotonFinalizarCompra" class="FinalizarCompra">Finalizar Compra</button>
+        </div>
+
+        </div> 
+    </div>
+    <script src="script.js"></script>
         <p>&copy; 2026 Gara. Todos los derechos reservados</p>
     </footer>
     
+   
 </body>
 </html>
