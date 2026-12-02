@@ -147,7 +147,7 @@ if (BotonLimpiarCarrito) {
 if (BotonFinalizarCompra) {
     BotonFinalizarCompra.addEventListener('click', () => {
         if (carrito.length === 0) {
-            if (MensajeCarrito) MensajeCarrito.textContent = "Agregá productos para finalizar la compra.";
+            if (MensajeCarrito) MensajeCarrito.textContent = "Agrega productos para finalizar la compra.";
             return;
         }
         carrito = [];
